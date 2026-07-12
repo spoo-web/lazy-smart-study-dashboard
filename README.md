@@ -27,4 +27,4 @@ GitHub:
 https://github.com/spoo-web
 
 LinkedIn:
-https://www.linkedin.com/in/spoorthi-m-6600b1418
+https://www.linkedin.com/in/spoorthi-m2004
