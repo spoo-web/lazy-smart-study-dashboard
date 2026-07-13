@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Dashboard</title>
+    <link rel="stylesheet" href="sytle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <div>
+        <img src="image/logo.png" alt="logo" width="110px">
+    </div>
+
+    <!-- Nav Bar -->
+    <nav>
+        <button id="startBtn">Click here...</button>
+        <a href="#" id="login">Login</a>
+    </nav>
+
+    <section id="loginSec">
+        <div id="log">
+            <input class="inputemail" id="email" type="email" placeholder="Enter your email">
+
+            <div class="password-container">
+                <input class="input" id="password" type="password" placeholder="Enter your password">
+                <i class="fa-solid fa-eye" id="togglePassword"></i>
+            </div>
+
+            <button class="input" id="EnterBtn">Enter</button>
+        </div>
+    </section>
+
+    <!-- DashBorad -->
+    <div class="container">
+        <header>
+            <div id="head">
+                <h3><b>Wel Come To...</b></h3>
+                <h1>😴 Lazy Smart Study</h1>
+                <h1>Personal Study Dashboard</h1>
+                <h2>Study Smarter, Not Harder.</h2>
+                <button id="strBtn">Start</button>
+            </div>
+
+            <div id="studyPlan" style="display: none;">
+                <h2>Today's Study Plan...📖</h2>
+                <p style="color: #3b82f6;"><b>Topic:</b> <span class="topicColor" id="showTopic"></span></p>
+                <p style="color: #3b82f6;"><b>Time:</b> <span class="topicColor" id="showTime">25 Min</span></p>
+
+            </div>
+        </header>
+
+
+        <main id="dashboard">
+
+            <div class="goals" id="goal">
+                <h2>🎯<i>Today's Topic</i></h2>
+                <textarea id="text" placeholder="What are you learning today?"></textarea>
+                <button id="textBtn">
+                    <i id="icon" class="fa-solid fa-bookmark"></i>
+                    Save Topic
+                </button>
+
+                <p id="showTopic"></p>
+            </div>
+
+            <div class="tasks" id="task">
+                <h2>✅<i>Today's Task's</i></h2>
+                <input id="taskInput" type="text" placeholder="Make a list of your task..">
+                <button id="addBtn">Add</button>
+                <ul id="taskList"></ul>
+            </div>
+
+            <div class="timer" id="time">
+                <h2>⏰<i>Pomodoro Timer</i></h2>
+                <p id="crtTime">25:00</p>
+
+                <div class="timer-btn">
+                    <button id="starTime">Start</button>
+                    <button id="pauseTime">Pause</button>
+                    <button id="resetTime">Reset</button>
+                </div>
+            </div>
+
+            <div class="searchNote" id="search">
+                <h2>🔍 Study Resources</h2>
+                <textarea id="searchUser" placeholder="Type Here..."></textarea>
+                <button id="goggleBtn">👀 Search Google</button>
+                <button id="youtubebtn">▶ Watch on YouTube</button>
+                <button id="mdnBtn">📖 MDN Document</button>
+            </div>
+
+            <div class="notes" id="note">
+                <div id="showNote">
+                    <h2>📝<i>Quick notes</i></h2>
+                    <textarea name="note" id="showtext" placeholder="Write your notes here..."></textarea>
+                    <button id="saveNote">
+                        <i id="icon" class="fa-solid fa-file-lines"></i>
+                        Save Note
+                    </button>
+                </div>
+            </div>
+
+            <div class="games" id="game">
+                <h2>🎮<i>Game Section</i></h2>
+                <a href="Games/clickGame/index.html">
+                    <button id="clickGame">🎯 Click Game</button>
+                </a>
+                <a href="Games/RockPaperScissorGame/index.html">
+                    <button id="rpsGame">✋RockpaperScissor Game</button>
+                </a>
+                <a href="Games/TicTocToeGame/index.html">
+                    <button id="tttGame">🎮 TicTocToe Game</button>
+                </a>
+            </div>
+        </main>
+
+    </div>
+
+    <div id="hideNote">
+        <h2>📚 Saved Notes</h2>
+        <textarea name="text" id="hideTxt"></textarea>
+        <button id="trashtext">Trash</button>
+        <button id="closeNote">Close</button>
+    </div>
+
+    <footer> 
+        <div class="footer-con">
+            <h2>💜 Lazy Smart Study DashBorad</h2>
+            <p>Made with ❤️ using HTML , CSS & javaScript</p>
+            <p>© 2026 Spoorthi M</p>
+
+            <div class="footer-link">
+                <a href="https://github.com/spoo-web" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/spoorthi-m2004" target="_blank">LinkedIn</a>
+                <a href="mailto:spoorthiworkmail2004@email.com">Email</a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,377 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.4)),
+        url("./image/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    margin-top: 38px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 18px;
+}
+
+img {
+    mix-blend-mode: darken;
+
+}
+
+a {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #2563eb;
+}
+
+a:active {
+    color: black;
+}
+
+#startBtn {
+    height: 3rem;
+    width: 9rem;
+    background-color: rgb(231, 234, 238);
+    color: black;
+    font-size: 16px;
+    border-radius: 20px;
+    border: 1.5px solid rgb(73, 72, 72);
+}
+
+#startBtn:active {
+    background-color: hsl(220, 3%, 78%);
+}
+
+#startButton {
+    text-align: center;
+}
+
+.password-container {
+    position: relative;
+    width: 100%;
+}
+
+.password-container .input {
+    width: 100%;
+    padding-right: 45px;
+    box-sizing: border-box;
+}
+
+#togglePassword {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+    font-size: 18px;
+}
+
+textarea{
+    text-transform: capitalize;
+}
+
+#loginSec {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#log {
+    width: 400px;
+    height: 300px;
+    margin: 0;
+    padding: 30px;
+    border-radius: 15px;
+    position: static;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    box-shadow: 0px 2px 10px rgb(0, 0, 0, 1.15);
+    background-image: linear-gradient(rgba(255, 255, 255, 0.8)),
+        url("./image/logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.input {
+    height: 30px;
+    width: 250px;
+    background-color: #d5d2d2;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0px 2px 10px rgb(0, 0, 0, 1.15)
+}
+
+#strBtn {
+    height: 3rem;
+    width: 9rem;
+    background-color: rgb(231, 234, 238);
+    color: black;
+    font-size: 16px;
+    border-radius: 20px;
+    border: 1.5px solid rgb(73, 72, 72);
+}
+
+#strBtn:hover {
+    background-color: #908c8c;
+}
+
+#strBtn:active {
+    background-color: rgb(215, 214, 214);
+}
+
+.inputemail {
+    height: 28px;
+    width: 400px;
+    background-color: #d5d2d2;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0px 2px 10px rgb(0, 0, 0, 1.15)
+}
+
+#EnterBtn {
+    background-color: #2563eb;
+}
+
+.topicColor {
+    color: black;
+    text-transform: capitalize;
+}
+
+header {
+    height: 300px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 20px;
+    border: 1.5px solid black;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+}
+
+h1 {
+    color: #3b82f6;
+}
+
+textarea {
+    width: 90%;
+    height: 80px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: none;
+}
+
+main {
+    margin-top: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+#taskInput {
+    width: 60%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: none;
+}
+
+#taskList {
+    list-style-position: inside;
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+}
+
+#taskList li {
+    margin: 8px 0;
+    padding: 0;
+    font-size: 12px;
+    display: list-item;
+}
+
+#crtTime{
+    font-size: 20px;
+    font-weight: bold;
+    margin: 40px 0;
+    text-align: center;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+button:active {
+    background-color: white;
+    color: black;
+}
+
+#icon {
+    color: white;
+}
+
+#icon:active {
+    background-color: white;
+    color: black;
+}
+
+.games button {
+    width: 90%;
+}
+
+.timer-btn{
+    margin-top: 80px;
+    display: flex;
+}
+
+.searchNote{
+    width:220px;
+    min-height:243px;
+    background:#fff;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:15px;
+    box-shadow:0 2px 10px rgb(0,0,0,1.15);
+
+    transition:0.3s ease;
+}
+
+.searchNote:hover{
+    transform:translateY(-8px);
+    box-shadow:0 2px 10px rgb(0,0,0,0.25);
+}
+
+#searchUser{
+    height: 10px;
+    text-transform: capitalize;
+}
+
+.goals,
+.tasks,
+.timer,
+.notes,
+.games {
+    width: 220px;
+    min-height: 243px;
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 2px 10px rgb(0, 0, 0, 1.15);
+    transition: 0.3s;
+}
+
+.goals:hover,
+.tasks:hover,
+.timer:hover,
+.notes:hover,
+.games:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 2px 10px rgb(0, 0, 0, 0.25);
+}
+
+#noteSec{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.blur{
+    filter: blur(5px);
+}
+
+
+#hideNote {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    height: 400px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 2px 10px rgb(0, 0, 0, 1.15);
+    background-image: linear-gradient(rgba(255, 255, 255, 0.8)),
+    url("./image/book.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1000;
+}
+
+#hideTxt {
+    height: 60%;
+}
+
+footer{
+    margin-top: 50px;
+    padding: 30px;
+    text-align: center;
+    background: #f5f5f5;
+    border-top: 2px solid #ddd;
+}
+
+.footer-con h2{
+    margin-bottom: 8px 0;
+}
+
+.footer-link{
+    margin-top: 15px;
+}
+
+.footer-link a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: #4a6cf7;
+    font-weight: bold;
+}
+
+.footer-link a:hover{
+    text-decoration: underline;
+}
