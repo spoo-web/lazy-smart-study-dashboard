@@ -161,7 +161,8 @@ textarea{
 }
 
 header {
-    height: 300px;
+    height: auto;
+    padding: 30px 20px;
     background-color: white;
     padding: 40px;
     border-radius: 15px;
@@ -261,10 +262,13 @@ button:active {
 .timer-btn{
     margin-top: 80px;
     display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .searchNote{
-    width:220px;
+    width:100%;
+    max-width: 350px;
     min-height:243px;
     background:#fff;
     padding:20px;
@@ -290,7 +294,8 @@ button:active {
 .timer,
 .notes,
 .games {
-    width: 220px;
+    width: 100%;
+    max-width: 350px;
     min-height: 243px;
     background-color: white;
     padding: 20px;
@@ -374,4 +379,12 @@ footer{
 
 .footer-link a:hover{
     text-decoration: underline;
+}
+
+@media (min-width: 768px){
+    main{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 }
